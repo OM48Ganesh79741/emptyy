@@ -1,0 +1,129 @@
+.main-container
+{
+  width:577px;
+  height:fit-content ;
+  margin-left:75px ;
+
+}
+
+h3
+{
+  color: blueviolet;
+}
+
+.add-panel
+{
+  width: 700px;
+   height: 60px;
+   border: 1px solid blue;
+   background-color: aqua;
+   display: flex;
+   justify-content: space-between;
+}
+
+#inputSearch
+{
+  margin-top: 15px;
+  border: 1px solid;
+  border-radius: 5px;
+  height: 25px;
+  width: 210px;
+  background-color: aliceblue
+}
+
+.addpaneldiv
+{
+  
+  margin-left: 5px;
+ 
+}
+
+.addpanelinput
+{
+   border: 1px solid;
+  border-radius: 5px;
+  height: 25px;
+  width: 140px;
+  background-color: aliceblue;
+
+}
+
+
+
+.add-panel button{
+  border: 1px solid;
+  border-radius: 5px;
+  font-size: 11px;
+  line-height: 15px;
+  margin-left: 5px;
+  background-color: greenyellow;
+  width: 60px;
+  margin-right: 5px;
+   height: 22px;
+   margin-top: 20px;
+  
+
+}
+
+
+.table
+{
+  margin-top: 12px;
+  width: 585px;
+  height: fit-content;
+  border: 1px solid;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th
+{
+  border: 1px solid;
+  border-radius: 5px;
+  font-size: 20px;
+  line-height: 25px;
+  background-color: blue;
+
+}
+
+td
+{
+  border: 1px solid;
+  font-size: 15px;
+  line-height: 20px;
+
+}
+
+.editbtn
+{
+   border:1px solid;
+   font-size: 15px;
+   line-height: 12px;
+   width: 50px;
+   border-radius: 5px;
+   background-color: #36b5db;
+}
+
+.deletebtn
+{
+   border:1px solid;
+   font-size: 15px;
+   line-height: 12px;
+   width: 50px;
+   border-radius: 5px;
+   background-color:  #df4cdf;;
+}
+
+.errorMsg
+{
+  color: red;
+}
+
+.errorMsg h4
+{
+  margin-bottom: 0%;
+}
+
+
+
+
